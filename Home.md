@@ -1,4 +1,6 @@
 # Willkommen zur Summerschool Creative Coding!
+## Austausch
+<a href="https://miro.com/app/board/uXjVMog3wYg=/?share_link_id=32181823567" target="_blank">Unser Miro Board</a>
 
 ## Programm 
 ## Montag, 4.9.2023
@@ -7,32 +9,35 @@
 * p5.js Umgebung 
 * Mein erstes Programm (Malprogramm)
 * <a href="https://github.com/hzuellig/zhdk23/wiki/BeispieleIntros">Interaktive Graphiken, Beispiele Web</a>
-* <a href="https://editor.p5js.org/hzuellig/sketches/D77TIH5r3">Bildimport</a>
-* Mausposition abfragen
+* <a href="https://editor.p5js.org/hzuellig/sketches/D77TIH5r3" target="_blank">Bildimport</a>
+* <a href="https://editor.p5js.org/hzuellig/sketches/rA5QYyX33" target="_blank">Mausposition abfragen</a>
 
 ### Nachmittag :boom:
-* <a href="https://github.com/hzuellig/zhdk23/wiki/Variablen">Variablen Intro</a>
-* <a href="https://editor.p5js.org/hzuellig/sketches/EBJ72YA0G">Variablen und p5.js Namensraum</a>
-* <a href="https://editor.p5js.org/hzuellig/sketches/7ca2_cUHf">Steuerung von Parametern, Mausposition </a>
-* <a href="https://github.com/hzuellig/Creative_Coding/wiki/3.-Tag----(Schieben)#die-funktion-map">Wertebereiche umrechnen, map Funktion</a>
-* <a href="https://editor.p5js.org/hzuellig/sketches/TCfm12NU2">Steuerung von Parametern, Slider</a>
-* <a href="https://editor.p5js.org/hzuellig/sketches/mCOBwv65q">SVG Import</a>
+* <a href="https://github.com/hzuellig/zhdk23/wiki/Variablen" target="_blank">Variablen Intro</a>
+* <a href="https://editor.p5js.org/hzuellig/sketches/EBJ72YA0G" target="_blank">Variablen und p5.js Namensraum</a>
+* <a href="https://editor.p5js.org/hzuellig/sketches/7ca2_cUHf" target="_blank">Steuerung von Parametern, Mausposition </a>
+* <a href="https://github.com/hzuellig/Creative_Coding/wiki/3.-Tag----(Schieben)#die-funktion-map" target="_blank">Wertebereiche umrechnen, map Funktion</a>
+* <a href="https://editor.p5js.org/hzuellig/sketches/TCfm12NU2" target="_blank">Steuerung von Parametern, Slider</a>
+* <a href="https://editor.p5js.org/hzuellig/sketches/ewlNSsa3c" target="_blank">SVG Import</a>
 * Übung 2 Objekte interaktiv über Maus oder Slider steuern
-<a href="http://lillian.com/films/">(Lilian F. Schwartz)</a>
+<a href="http://lillian.com/films/" target="_blank">(Lilian F. Schwartz)</a>
 
 ## Dienstag, 5.9.2023
 
 ### Morgen :boom:
 * Koordinatensystem transformieren (Rotation)
 * Pseudo Zufälligkeit generieren
-* <a href="https://editor.p5js.org/hzuellig/sketches/aKRnKF780">Zeitliche Wiederholung </a>
-* <a href="https://github.com/hzuellig/zhdk23/wiki/Schleifen">Einfache Schleifen</a> 
-* Übung Joseph Albers
-* Export
+* <a href="https://editor.p5js.org/hzuellig/sketches/aKRnKF780" target="_blank">Zeitliche Wiederholung (Frame by Frame)</a>
+* <a href="https://editor.p5js.org/hzuellig/sketches/gRSJsFfuG" target="_blank">Einfache Schleifen</a> <a href="https://github.com/hzuellig/zhdk23/wiki/Schleifen" target="_blank">(Background Material)</a> 
+* Übung Flowers
+* Extra: <a href="https://editor.p5js.org/hzuellig/sketches/Lcndw9vTz"  target="_blank">Steuerung über Mikrophon</a>
+* <a href="https://editor.p5js.org/hzuellig/sketches/cqRsVPDbw"  target="_blank">Export als png</a>
+* <a href="https://editor.p5js.org/hzuellig/sketches/cqRsVPDbw"  target="_blank">Export als svg</a>
 
 ### Nachmittag :boom:
-* Schleifen in Schleifen 
-* Übung Recreate Vera Molnar
+* Arbeit im Raster: Schleifen in Schleifen, <a href="https://editor.p5js.org/hzuellig/sketches/cm13zYzB7" target="_blank">Start </a>
+* <a href="https://editor.p5js.org/hzuellig/sketches/5h0cHMa5G" target="_blank">Fertige Version</a>
+* <a href="https://en.wikipedia.org/wiki/Truchet_tiles" target="_blank">Übung Truchet Tiles </a>
 
 ## Mittwoch, 6.9.2023
 

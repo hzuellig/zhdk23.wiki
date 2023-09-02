@@ -62,14 +62,7 @@ Ist i mit dem Wert 400 kleiner oder gleich 400 (width ist auf 400 gesetzt)? Ja�
 Ist i mit dem Wert 410 kleiner oder gleich 400? Nein…. Stop<br/>
 Solange also die Bedingung wahr ist, wird die Schleife ausgeführt. Sobald die Bedingung falsch wird, wird der Code <br/>innerhalb der Schleifenfunktion nicht mehr ausgeführt und die for-Schleife endet.<br/>
 
-### Uebung 
-> Mache ein Duplikat von https://editor.p5js.org/hzuellig/sketches/hdH5-ImpJ und ändere schrittweise alle drei Angaben. Beobachte genau, wie sich die Änderung auswirkt.<br/>
-> 1. Angabe: wo beginnst du zu zählen? **Initialisierung der Laufvariable**.<br/>
-> 2. Angabe: wann hörst du auf? **Durchlauf-Bedingung** <br/>
-> 3. Angabe: um wieviel erhöhst du bei jedem Schritt? **Laufvariable updaten** <br/>
 
-### Uebung 
-> Entwirf eine eigene Komposition mit einer Schleife. Du kannst dazu auch deine Übung 2 von Tag 1 verwenden und auf dieser Basis arbeiten (eventuell musst du deine Komposition etwas vereinfachen). <br/>
 ### Uebung 
 > Betrachte dieses Beispiel: <br/>
 > [Beispiel](https://editor.p5js.org/hzuellig/sketches/1GmmhWQtp)  <br/>
