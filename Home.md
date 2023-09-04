@@ -18,10 +18,12 @@
 * <a href="https://editor.p5js.org/hzuellig/sketches/rA5QYyX33" target="_blank">Mausposition abfragen</a>
 
 ### Nachmittag :boom:
+* <a href="https://editor.p5js.org/hzuellig/sketches/7ca2_cUHf" target="_blank">Steuerung von Parametern, Mausposition </a>
+* * <a href="https://editor.p5js.org/hzuellig/sketches/phDMIvxBf" target="_blank">eine eigene Variable erstellen</a>
+* <a href="https://github.com/hzuellig/Creative_Coding/wiki/3.-Tag----(Schieben)#die-funktion-map" target="_blank">Wertebereiche umrechnen, map Funktion</a>
 * <a href="https://github.com/hzuellig/zhdk23/wiki/Variablen" target="_blank">Variablen Intro</a>
 * <a href="https://editor.p5js.org/hzuellig/sketches/EBJ72YA0G" target="_blank">Variablen und p5.js Namensraum</a>
-* <a href="https://editor.p5js.org/hzuellig/sketches/7ca2_cUHf" target="_blank">Steuerung von Parametern, Mausposition </a>
-* <a href="https://github.com/hzuellig/Creative_Coding/wiki/3.-Tag----(Schieben)#die-funktion-map" target="_blank">Wertebereiche umrechnen, map Funktion</a>
+
 * <a href="https://editor.p5js.org/hzuellig/sketches/TCfm12NU2" target="_blank">Steuerung von Parametern, Slider</a>
 * <a href="https://editor.p5js.org/hzuellig/sketches/ewlNSsa3c" target="_blank">SVG Import</a>
 * Übung 2 Objekte interaktiv über Maus oder Slider steuern
