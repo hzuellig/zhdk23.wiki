@@ -23,7 +23,6 @@
 * <a href="https://github.com/hzuellig/Creative_Coding/wiki/3.-Tag----(Schieben)#die-funktion-map" target="_blank">Wertebereiche umrechnen, map Funktion</a>
 * <a href="https://github.com/hzuellig/zhdk23/wiki/Variablen" target="_blank">Variablen Intro</a>
 * <a href="https://editor.p5js.org/hzuellig/sketches/EBJ72YA0G" target="_blank">Variablen und p5.js Namensraum</a>
-
 * <a href="https://editor.p5js.org/hzuellig/sketches/TCfm12NU2" target="_blank">Steuerung von Parametern, Slider</a>
 * <a href="https://editor.p5js.org/hzuellig/sketches/mCOBwv65q" target="_blank">SVG Import</a>
 * Übung 2 Objekte interaktiv über Maus oder Slider steuern
