@@ -6,13 +6,12 @@
 ## Montag, 4.9.2023
 
 ### Morgen :boom: 
-* <a href="https://p5js.org/community/">p5.js Umgebung 
-
-* <a href="https://editor.p5js.org/belleville/sketches/4msi8skFQ">Mein erstes Programm (Malprogramm)
-* <a href="https://editor.p5js.org/belleville/sketches/wIWqMFKWN">Mein erstes Programm (Malprogramm extended version) 
-* <a href="https://belleville.ch/cc.html"> Programmieren in Worten
-
-* <a href="https://github.com/hzuellig/zhdk23/wiki/BeispieleIntros">Interaktive Graphiken, Beispiele Web</a>
+* <a href="https://p5js.org/community/" target="_blank">p5.js Umgebung </a>
+* <a href="https://bmoren.github.io/p5js-cheat-sheet/de.html" target="_blank">Cheatsheet p5.js</a>
+* <a href="https://editor.p5js.org/belleville/sketches/4msi8skFQ" target="_blank">Mein erstes Programm (Malprogramm)</a>
+* <a href="https://editor.p5js.org/belleville/sketches/wIWqMFKWN" target="_blank">Mein erstes Programm (Malprogramm extended version) </a>
+* <a href="https://belleville.ch/cc.html" target="_blank"> Programmieren in Worten</a>
+* <a href="https://github.com/hzuellig/zhdk23/wiki/BeispieleIntros" target="_blank">Interaktive Graphiken, Beispiele Web</a>
 * <a href="https://editor.p5js.org/hzuellig/sketches/D77TIH5r3" target="_blank">Bildimport</a>
 * <a href="https://editor.p5js.org/hzuellig/sketches/rA5QYyX33" target="_blank">Mausposition abfragen</a>
 
