@@ -39,14 +39,24 @@
 * Übung Flowers, <a href="https://www.google.com/search?client=firefox-b-d&sca_esv=562531629&sxsrf=AB5stBgzcnP2bU-JRk1ePMRZq_QeJo0ASA:1693839731292&q=emma+kunz&tbm=isch&source=lnms&sa=X&ved=2ahUKEwjflfXbnJGBAxVphP0HHYZXATsQ0pQJegQICBAB&biw=1605&bih=928&dpr=2">Inspiration Emma Kunz</a>
 * Extra: <a href="https://editor.p5js.org/hzuellig/sketches/Lcndw9vTz"  target="_blank">Steuerung über Mikrophon</a>
 * <a href="https://editor.p5js.org/hzuellig/sketches/cqRsVPDbw"  target="_blank">Export als png</a>
+* <a href="https://editor.p5js.org/hzuellig/sketches/ewlNSsa3c">Export als SVG</a>
+
+### Nachmittag :boom:
+* <a href="https://editor.p5js.org/hzuellig/sketches/QzHJV8O07">Start Muster X-Achse </a>
+* <a href="https://editor.p5js.org/hzuellig/sketches/U3GBID07h">Start Muster X-Achse und Y-Achse </a>
+* <a href="https://editor.p5js.org/hzuellig/sketches/yHuPTGVfw7">Final Muster X-Achse und Y-Achse </a>
+
+#### Truchet
+Arbeit zu zweit
+* Koordinaten (A4-Print Out)
+* Arbeit im Raster <a href="https://editor.p5js.org/hzuellig/sketches/cm13zYzB7" target="_blank">Start </a>
+Versucht, zu zweit zuerst einen einfachen, dann einen doppelten Loop zu schreiben.
+
+#### Entwurf eigener Muster
+* <a href="https://en.wikipedia.org/wiki/Truchet_tiles" target="_blank">Übung Truchet Tiles </a>
 <br>Inspiration
 * <a href="https://belleville.ch/tempo/creativecoding/inspiration/"  target="_blank">Inspiration Keramik & Tapeten</a>
 * <a href="https://www.bisazza.com/en-global/designer/india-mahdavi"  target="_blank">Inspiration India Mahdavi</a>
-
-### Nachmittag :boom:
-* Arbeit im Raster: Schleifen in Schleifen, <a href="https://editor.p5js.org/hzuellig/sketches/cm13zYzB7" target="_blank">Start </a>
-* <a href="https://editor.p5js.org/hzuellig/sketches/5h0cHMa5G" target="_blank">Fertige Version</a>
-* <a href="https://en.wikipedia.org/wiki/Truchet_tiles" target="_blank">Übung Truchet Tiles </a>
 
 ## Mittwoch, 6.9.2023
 
