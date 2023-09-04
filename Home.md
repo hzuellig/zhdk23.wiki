@@ -35,10 +35,12 @@
 * Pseudo Zufälligkeit generieren
 * <a href="https://editor.p5js.org/hzuellig/sketches/aKRnKF780" target="_blank">Zeitliche Wiederholung (Frame by Frame)</a>
 * <a href="https://editor.p5js.org/hzuellig/sketches/gRSJsFfuG" target="_blank">Einfache Schleifen</a> <a href="https://github.com/hzuellig/zhdk23/wiki/Schleifen" target="_blank">(Background Material)</a> 
-* Übung Flowers, <a href="https://www.google.com/search?client=firefox-b-d&sca_esv=562531629&sxsrf=AB5stBgzcnP2bU-JRk1ePMRZq_QeJo0ASA:1693839731292&q=emma+kunz&tbm=isch&source=lnms&sa=X&ved=2ahUKEwjflfXbnJGBAxVphP0HHYZXATsQ0pQJegQICBAB&biw=1605&bih=928&dpr=2">Inspiration Emma Kunz</a>
+* Übung Flowers
 * Extra: <a href="https://editor.p5js.org/hzuellig/sketches/Lcndw9vTz"  target="_blank">Steuerung über Mikrophon</a>
 * <a href="https://editor.p5js.org/hzuellig/sketches/cqRsVPDbw"  target="_blank">Export als png</a>
-* <a href="https://editor.p5js.org/hzuellig/sketches/cqRsVPDbw"  target="_blank">Export als svg</a>
+Inspiration
+* <a href="https://belleville.ch/tempo/creativecoding/inspiration/"  target="_blank">Inspiration Keramik & Tapeten</a>
+* <a href="https://www.bisazza.com/en-global/designer/india-mahdavi"  target="_blank">Inspiration India Mahdavi</a>
 
 ### Nachmittag :boom:
 * Arbeit im Raster: Schleifen in Schleifen, <a href="https://editor.p5js.org/hzuellig/sketches/cm13zYzB7" target="_blank">Start </a>
