@@ -53,3 +53,8 @@
 * Distanz zur Maus berechnen, Parameter über Distanz steuern
 * abschliessendes Projekt
 * Gemeinsamer Abschluss, Ausblick
+
+
+# Referenzen
+* <a href="https://openprocessing.org/" target="_blank">Open Processing</a>
+* <a href="http://www.generative-gestaltung.de/2/" target="_blank">Generative Gestaltung</a>
