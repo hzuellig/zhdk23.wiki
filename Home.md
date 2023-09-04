@@ -54,8 +54,7 @@ Arbeit zu zweit
 Versucht, zu zweit zuerst einen einfachen, dann einen doppelten Loop zu schreiben.
 
 #### Entwurf eigener Muster
-* <a href="https://en.wikipedia.org/wiki/Truchet_tiles" target="_blank">Übung Truchet Tiles </a>
-<br>Inspiration
+* <a href="https://en.wikipedia.org/wiki/Truchet_tiles" target="_blank">Inspiration Truchet Tiles </a>
 * <a href="https://belleville.ch/tempo/creativecoding/inspiration/"  target="_blank">Inspiration Keramik & Tapeten</a>
 * <a href="https://www.bisazza.com/en-global/designer/india-mahdavi"  target="_blank">Inspiration India Mahdavi</a>
 
