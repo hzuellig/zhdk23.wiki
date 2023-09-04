@@ -25,7 +25,7 @@
 * <a href="https://editor.p5js.org/hzuellig/sketches/EBJ72YA0G" target="_blank">Variablen und p5.js Namensraum</a>
 
 * <a href="https://editor.p5js.org/hzuellig/sketches/TCfm12NU2" target="_blank">Steuerung von Parametern, Slider</a>
-* <a href="https://editor.p5js.org/hzuellig/sketches/ewlNSsa3c" target="_blank">SVG Import</a>
+* <a href="https://editor.p5js.org/hzuellig/sketches/mCOBwv65q" target="_blank">SVG Import</a>
 * Übung 2 Objekte interaktiv über Maus oder Slider steuern
 <a href="http://lillian.com/films/" target="_blank">(Lilian F. Schwartz)</a>
 
