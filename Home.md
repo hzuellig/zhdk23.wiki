@@ -35,16 +35,16 @@
 * <a href="https://editor.p5js.org/belleville/sketches/3gaw9CGvN" target="_blank">Example rotating grid</a>
 * <a href="https://editor.p5js.org/belleville/full/ixc9HV_J8" target="_blank">Typo-Ornament"</a>
 * <a href="https://editor.p5js.org/belleville/sketches/xXcSFrJmv" target="_blank">Exercise rotating R</a>
-* Skalieren
+* Scale
 * <a href="https://editor.p5js.org/belleville/sketches/w55KjyyCf" target="_blank">Function scale</a>
-* <a href="https://editor.p5js.org/belleville/sketches/IMD03qvJs" target="_blank">Paint symmetry"</a>
-* <a href="https://editor.p5js.org/belleville/sketches/G6Xz8xBEg" target="_blank">Paint symmetry 2 axis"</a>
-* <a href="https://editor.p5js.org/belleville/sketches/1-eHqeC_u" target="_blank">Paint symmetry n axis (Mandala)"</a>
+* <a href="https://editor.p5js.org/belleville/sketches/IMD03qvJs" target="_blank">Paint symmetry</a>
+* <a href="https://editor.p5js.org/belleville/sketches/G6Xz8xBEg" target="_blank">Paint symmetry 2 axis</a>
+* <a href="https://editor.p5js.org/belleville/sketches/1-eHqeC_u" target="_blank">Paint symmetry n axis (Mandala)</a>
 * Pseudo Zufälligkeit generieren
-* <a href="https://editor.p5js.org/belleville/sketches/JObI1-Vai" target="_blank">Random Points"</a>
-* <a href="https://editor.p5js.org/belleville/sketches/AUTODXWqL" target="_blank">Exercise Random"</a>
-* <a href="https://editor.p5js.org/belleville/full/b1tmyHMhC" target="_blank">Random Ornament"</a>
-* <a href="https://editor.p5js.org/belleville/sketches/PPzzN5dtJ" target="_blank">Random Brush"</a>
+* <a href="https://editor.p5js.org/belleville/sketches/JObI1-Vai" target="_blank">Random Points</a>
+* <a href="https://editor.p5js.org/belleville/sketches/AUTODXWqL" target="_blank">Exercise Random</a>
+* <a href="https://editor.p5js.org/belleville/full/b1tmyHMhC" target="_blank">Random Ornament</a>
+* <a href="https://editor.p5js.org/belleville/sketches/PPzzN5dtJ" target="_blank">Random Brush</a>
 * Frame by Frame
 * <a href="https://editor.p5js.org/hzuellig/sketches/aKRnKF780" target="_blank">Zeitliche Wiederholung (Frame by Frame)</a>
 * <a href="https://editor.p5js.org/hzuellig/sketches/gRSJsFfuG" target="_blank">Einfache Schleifen</a>
