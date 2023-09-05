@@ -6,6 +6,7 @@
 ## Montag, 4.9.2023
 
 ### Morgen :boom: 
+* <a href="https://github.com/hzuellig/zhdk23/wiki/Examples" target="_blank">Montag Start: 5 Beispiele von codes</a>
 * <a href="https://p5js.org/community/" target="_blank">p5.js Umgebung </a>
 * <a href="https://bmoren.github.io/p5js-cheat-sheet/de.html" target="_blank">Cheatsheet p5.js</a>
 * <a href="https://editor.p5js.org/belleville/sketches/4msi8skFQ" target="_blank">Mein erstes Programm (Malprogramm)</a>
