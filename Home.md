@@ -50,7 +50,7 @@
 * <a href="https://editor.p5js.org/hzuellig/sketches/gRSJsFfuG" target="_blank">Einfache Schleifen</a>
  <a href="https://github.com/hzuellig/zhdk23/wiki/Schleifen" target="_blank">(Background Material)</a> 
 * Übung Flowers, <a href="https://www.google.com/search?client=firefox-b-d&sca_esv=562531629&sxsrf=AB5stBgzcnP2bU-JRk1ePMRZq_QeJo0ASA:1693839731292&q=emma+kunz&tbm=isch&source=lnms&sa=X&ved=2ahUKEwjflfXbnJGBAxVphP0HHYZXATsQ0pQJegQICBAB&biw=1605&bih=928&dpr=2">Inspiration Emma Kunz</a>
-* <a href="https://editor.p5js.org/hzuellig/sketches/7A0C8GKUo">Inspiration Mandala </a>
+* <a href="https://openprocessing.org/sketch/1994941">Inspiration Mandala </a>
 * Extra: <a href="https://editor.p5js.org/hzuellig/sketches/Lcndw9vTz"  target="_blank">Steuerung über Mikrophon</a>
 * <a href="https://editor.p5js.org/hzuellig/sketches/cqRsVPDbw"  target="_blank">Export als png</a>
 * <a href="https://editor.p5js.org/hzuellig/sketches/ewlNSsa3c">Export als SVG</a>
