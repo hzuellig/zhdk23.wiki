@@ -96,3 +96,7 @@ Beispiel / Übungen <br>
 # Referenzen
 * <a href="https://openprocessing.org/" target="_blank">Open Processing</a>
 * <a href="http://www.generative-gestaltung.de/2/" target="_blank">Generative Gestaltung</a>
+
+# Inspiration
+* <a href="https://p5js.org/examples/simulate-recursive-tree.html" target="_blank">Recursive Tree</a>
+* <a href="https://editor.p5js.org/Ben_Fozzie/sketches/6sCQSzmMi" target="_blank">Generative Fractal Trees</a>
