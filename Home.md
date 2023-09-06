@@ -78,6 +78,20 @@ Versucht, zu zweit zuerst einen einfachen, dann einen doppelten Loop zu schreibe
 
 ### Nachmittag :boom:
 * Distanz zur Maus berechnen, Parameter über Distanz steuern
+* <a href="https://editor.p5js.org/belleville/sketches/ee39gvNL2" target="_blank">rotating with atan2</a>
+
+* <a href="https://editor.p5js.org/belleville/sketches/02hQbwsmX" target="_blank">rotating with distance</a>
+
+* <a href="https://editor.p5js.org/belleville/sketches/ttef8mG6u" target="_blank">rotating with distance</a>
+
+
+Beispiel / Übungen <br>
+* <a href="https://editor.p5js.org/belleville/sketches/DYqFFAXzu" target="_blank">01 Angle</a>
+* <a href="https://editor.p5js.org/belleville/sketches/8vjiAJHDL" target="_blank">02 Angle</a>
+* <a href="https://editor.p5js.org/belleville/sketches/N6bz8F4qr" target="_blank">03 Angle</a>
+* <a href="https://editor.p5js.org/belleville/sketches/tTrc6ibv8" target="_blank">04 Angle</a>
+* <a href="https://editor.p5js.org/belleville/sketches/n5c7M2TT_" target="_blank"> Diagonals</a>
+* <a href="https://editor.p5js.org/belleville/sketches/Ibrsq4uWWN" target="_blank">Tin Tin Objectif Lune</a>
 * abschliessendes Projekt
 * Gemeinsamer Abschluss, Ausblick
 
