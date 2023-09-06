@@ -78,12 +78,9 @@ Versucht, zu zweit zuerst einen einfachen, dann einen doppelten Loop zu schreibe
 
 ### Nachmittag :boom:
 * Winkel und Distanz zur Maus berechnen, Parameter über Distanz steuern
-* <a href="https://editor.p5js.org/belleville/sketches/ee39gvNL2" target="_blank">rotating with atan2</a>
-
-* <a href="https://editor.p5js.org/belleville/sketches/02hQbwsmX" target="_blank">rotating with distance</a>
-
 * <a href="https://editor.p5js.org/belleville/sketches/ttef8mG6u" target="_blank">scale with distance</a>
-
+* <a href="https://editor.p5js.org/belleville/sketches/02hQbwsmX" target="_blank">rotating with distance</a>
+* <a href="https://editor.p5js.org/belleville/sketches/ee39gvNL2" target="_blank">rotating with atan2</a>
 
 Beispiel / Übungen <br>
 * <a href="https://editor.p5js.org/belleville/sketches/DYqFFAXzu" target="_blank">01 Angle</a>
